@@ -31,4 +31,3 @@ so ye(vectorDB) do kaam krte hain embeddings ko store aur un prr calcuation bhi 
 >LangChain gives us tool to handle this in an easier way with multiple languages such as python or javascript 
 
 
-
